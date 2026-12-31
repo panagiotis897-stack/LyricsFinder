@@ -57,6 +57,12 @@ wheels = [
 ]
 
 [[package]]
+name = "base"
+version = "0.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/39/e6ff597765d1ff30ba1bfcc80f4c98c74e93c9f31103e6b326d92f7e4192/base-0.0.0.tar.gz", hash = "sha256:feb97f56b135b56e9c853c63b5440482aff2ae8a5964ec299c49c0788843391a", size = 622, upload-time = "2023-05-09T21:56:34.941Z" }
+
+[[package]]
 name = "certifi"
 version = "2026.11.20"
 source = { registry = "https://pypi.org/simple" }
@@ -529,6 +535,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "alembic" },
+    { name = "base" },
     { name = "fastapi", extra = ["standard"] },
     { name = "psycopg", extra = ["binary"] },
     { name = "pydantic-settings" },
@@ -538,6 +545,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "alembic", specifier = ">=1.20.1" },
+    { name = "base", specifier = ">=0.0.0" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.170.8" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3.11" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
